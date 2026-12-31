@@ -4,16 +4,6 @@ import threading
 import time
 import streamlit as st
 
-
-# ---------------------------------------------------------
-# UniStud - Study Rooms + Focus Buddy
-# Install:
-#   pip install --upgrade streamlit
-# Run:
-#   streamlit run app.py
-# ---------------------------------------------------------
-
-
 def focus_buddy(enabled, idle_limit):
     """Runs Focus Buddy in the browser, so it reacts as soon as you return."""
     page = """
